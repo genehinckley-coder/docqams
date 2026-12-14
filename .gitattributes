@@ -8,3 +8,4 @@
 *.htm  -text
 *.html -text
 tests/golden/*.txt -text
+admincode/** linguist-vendored
